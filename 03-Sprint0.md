@@ -1,4 +1,4 @@
-**# Sprint 0 * Fecha Inicio =  17/04/24  Fecha de Fin = 26/04/24:**
+**# Sprint 0 * Fecha Inicio =  17/04/2024  Fecha de Fin = 26/04/2024:*
 
 **Sprint goal: Generar la documentacion para el proyecto solicitado**
 
