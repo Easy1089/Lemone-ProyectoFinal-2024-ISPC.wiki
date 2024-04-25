@@ -13,7 +13,7 @@ Generacion de documentacion del proyecto Generación de Backlog y division de sp
 # Sprint 1
 **Fecha Inicio = 29/04/2024 - Fecha de Fin = 13/05/2024**
 
-_Daily 1:_
+__Daily 1:__
 
 
 
