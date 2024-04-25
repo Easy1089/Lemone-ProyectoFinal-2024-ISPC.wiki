@@ -1,5 +1,5 @@
 # Sprint 0
-****Fecha Inicio = 17/04/2024 Fecha de Fin = 26/04/2024:
+****Fecha Inicio = 17/04/2024 Fecha de Fin = 26/04/2024:****
 
 _Daily 1:_
 
@@ -25,7 +25,7 @@ _Daily 2:_
 
 **Fecha Inicio = 20/05/2024 - Fecha de Fin = 03/06/2024**
 
-_Daily 1:  _
+_Daily 1:_
 
 _Daily 2:_
 
