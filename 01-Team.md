@@ -18,4 +18,3 @@
 
 **## Landing page del proyecto inicial 2022**
 
-* https://landingpagevinos.dfrweb.com/#
