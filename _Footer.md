@@ -1,1 +1,1 @@
-**`https://github.com/Easy1089/Lemone-ProyectoFinal-2024-ISPC.wiki.git`**
+https://docs.google.com/spreadsheets/d/1QhUfOAF0PGEf14bLOStS_j_WkmvQPpw2/edit?usp=sharing&ouid=112566697764276120666&rtpof=true&sd=true
