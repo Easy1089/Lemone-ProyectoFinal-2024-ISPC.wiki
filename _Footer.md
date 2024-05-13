@@ -1,1 +1,1 @@
-https://drive.google.com/file/d/1_iS5SCF0id7BGzH4Zz6-0gyS2eunjVfS/view?usp=drive_link
+https://github.com/Easy1089/Lemone-ProyectoFinal-2024-ISPC/wiki
