@@ -13,11 +13,12 @@ Generacion de documentacion del proyecto Generación de Backlog y division de sp
 # Sprint 1
 **Fecha Inicio = 29/04/2024 - Fecha de Fin = 13/05/2024**
 
-__Daily 1:__
+_Daily 1:_ Recuperacion de proyecto de repositorio del año pasado, instalacion de front y back end por parte de cada integrante del grupo. 
+Revision del proyecto completo para verificar aspectos a mejora. Asignacion de tareas 
 
-
-
-_Daily 2:_
+_Daily 2:_ Revision del proyecto completo para verificar aspectos a mejora. Asignacion de tareas.
+Merge a rama development de todo lo modificado
+por parte de cada integrante, revision de codigo para evitar errores y rotura del codigo del proyecto antes de mergear a Master para cierre del sprint.
 
 
 
