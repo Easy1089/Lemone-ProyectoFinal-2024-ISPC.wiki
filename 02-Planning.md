@@ -1,10 +1,12 @@
 # Sprint 0
 
-Sprint goal ya definido: Generar la documentacion que respalde el desarrollo del proyecto.
+Sprint goal ya definido: Implementar mejoras en front y back del proyecto de sitio web del año pasado.
 
-“¿Qué podemos hacer en esta iteración?”. Definir product backlog. Generar historias de usuario acordes a cada sprint del proyecto, es decir lo que es front end y backend por separado. Crear tablero Kanban para generar las tareas que seran desarrolladas por el equipo en cada sprint. Subir documentacion solicitada del proyecto al repositorio de Github del proyecto y generar la wiki con las ceremonias de scrum solicitadas.
+“¿Qué podemos hacer en esta iteración?”. Detectar mejoras a realizar en el sitio web, generar nuevas secciones y metodos de logueo y carrito de compras.
+Actualización de bases de datos. Mejora en formulario de contacto. Actualización de seccion Acerca de.
+Aplicación de styles y fuentes en secciones navbar y footer. Sitio Responsive.
 
-¿cómo lo vamos a conseguir?” Definiendo alcance del proyecto a realizar. Generando product backlog en base al alcance del proyecto definido. Realizando la division de tareas del equipo en tareas definidas en el tablero Kanban del proyecto. Estableciendo plazos de entrega de las tareas realizadas por cada integrante del equipo y con revision previa de todo el grupo mas el scrum master (Daily sessions).
+"¿Cómo lo vamos a conseguir?” Definiendo alcance del proyecto a realizar.  Realizando la división de tareas del equipo en tareas definidas en el tablero Kanban del proyecto. Estableciendo plazos de entrega de las tareas realizadas por cada integrante del equipo y con revisión previa de todo el grupo más el scrum master (Daily sessions).
 
 # Sprint 1
 
