@@ -1,6 +1,6 @@
 # Sprint 0
 
-Retro Sprint 0
+**Retro Sprint 0**
 
 Que salio bien?
 
@@ -12,7 +12,7 @@ Aprender a delegar tareas, comprender que el proyecto es colectivo. La colaborac
 
 # Sprint 1
 
-Retro Sprint 1
+**Retro Sprint 1**
 
 Que salio bien?
 
