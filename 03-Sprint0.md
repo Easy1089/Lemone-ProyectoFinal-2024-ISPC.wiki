@@ -1,6 +1,6 @@
-**#Sprint 0 * Fecha Inicio =  17/04/2024  Fecha de Fin = 26/04/2024:**
+#Sprint 0 * Fecha Inicio = 17/04/2024 Fecha de Fin = 26/04/2024:
 
-**Sprint goal: Generar la documentacion para el proyecto solicitado**
+Sprint goal: Generar la documentacion para el proyecto solicitado
 
 * Se genero Product Backlog.
 * Se genero tablero Kanban con definicion de tareas para desarrollar en el sprint proximo.
