@@ -22,3 +22,4 @@ Que podemos mejorar?
 
 Aprender a delegar tareas, comprender que el proyecto es colectivo. La colaboración de todo el equipo de trabajo, mayor participacion a la hora de exponer el trabajo realizado. Plan de Accion Sostener comunicacion a traves de los canales habilitados. Mayor participacion en las meet donde se revisa el codigo realizado para subir a Github Se realizan reuniones por meet en donde participa todo el grupo. Division de tareas por cada integrante del grupo con asignacion de tareas especificas del proyecto grupales o individuales.
 
+Falta completar con lo solicitado en la review del dia viernes 17/05
