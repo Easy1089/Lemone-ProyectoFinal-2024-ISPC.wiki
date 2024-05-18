@@ -24,3 +24,5 @@ Aprender a delegar tareas, comprender que el proyecto es colectivo. La colaborac
 
 Tablero Mural : https://ideaboardz.com/for/Proyecto%20Lemone%20web/5282342 
 
+Conclusion de la Review Sprint 1: Se mejoro el frontend de la web pero se sacrifico funcionalidad. A tener en cuenta para el Sprint 2. 
+
