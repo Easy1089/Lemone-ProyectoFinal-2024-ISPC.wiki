@@ -18,3 +18,8 @@ Sprint goal ya definido: Implementar mejoras en front y back del proyecto de sit
 
 # Sprint 2
 
+Sprint goal ya definido: Implementar mejoras en front y back del proyecto del aplicativo movil del año pasado.
+
+“¿Qué podemos hacer en esta iteración?”. Detectar mejoras a realizar en el aplicativo movil en CRUD de productos y usuarios. Login de usuario funcional y con seguridad aplicada. Formulario de contacto funcional. Correcion de la navegacion entre views del proyecto. Revision de Base de datos. Linkeo de pagina web con proyecto movil. 
+
+"¿Cómo lo vamos a conseguir?” Realizando la división de tareas del equipo en tareas definidas en el tablero Kanban del proyecto. Estableciendo plazos de entrega de las tareas realizadas por cada integrante del equipo y con revisión previa de todo el grupo más el scrum master (Daily sessions).
