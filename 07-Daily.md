@@ -27,6 +27,35 @@ por parte de cada integrante, revision de codigo para evitar errores y rotura de
 **Fecha Inicio = 20/05/2024 - Fecha de Fin = 03/06/2024**
 
 _Daily 1:_
+21/05/2024 
+Revision del proyecto completo para verificar aspectos a mejorar. Asignación de tareas.
 
 _Daily 2:_
+22/05/2024 al 24/05/2024
+Preparación de entornos de trabajo, actualizando versión de Android studio. Todos los miembros del equipo trabajando con la misma versión.
 
+_Daily 3:_
+27/05/2024 al 31/05/2024
+Resolución de bugs en autentificación de usuarios (Melisa Apaz).
+Resolución de bugs en AMB de productos (Mateo Antunez).
+Resolución de bugs en navegabilidad de productos (Emiliano Guazzetti).
+Resolución de bugs en AMB de usuarios (Priscila Teruel).
+
+_Daily 4:_
+01/06/2024
+Creación de activity para visitar nuestra web desde mobile (Fabiola Benitez)
+Continuación de corrección de bugs en AMB de usuarios (Priscila Teruel)
+Creación de alta de productos destacados (Melisa Apaz)
+
+_Daily 5:_
+02/06/2024
+Corrección de activity de Contacto (Priscila Teruel).
+Agregado de validaciones en productos destacados (Melisa Apaz).
+
+_Daily 6:_
+03/06/2024
+Agregado de validaciones en AMB de usuarios (Priscila Teruel)
+Corrección de acceso a menú administrador vs. menú usuario común (Melisa Apaz)
+Actualización de wiki.
+Corrección de activity para visitar nuestra web desde mobile (Priscila Teruel)
+Retrospectiva
