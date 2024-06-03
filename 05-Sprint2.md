@@ -13,4 +13,4 @@
 * Corrección de formulario de contacto.
 * Realizar testing sobre diferentes activities.
 * Realizar accesibilidad sobre diferentes activities.
-* Creación de activity para visita de página web y para poder hacer la descarga de nuestra app mobile.
+* Implementación de activity para visita de página web y para poder hacer la descarga de nuestra app mobile.
