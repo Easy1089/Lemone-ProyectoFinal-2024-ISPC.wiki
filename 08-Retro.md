@@ -41,6 +41,8 @@ Compartimos link de Miro:
 
 https://miro.com/welcomeonboard/QmIzOXB0ellvVkFUNzc3emZTRjJUVkJ5N1N0SEcyN1RNQmZHMVREaTBOVWlnVmtTU1BXS01NS282b2RKMnNUMXwzNDU4NzY0NTkxMTM5ODk5NTg3fDI=?share_link_id=188763954339
 
+Adjuntamos PDF también:
 
+[Retrospectives.pdf](https://github.com/user-attachments/files/15542140/Retrospectives.pdf)
 
 
