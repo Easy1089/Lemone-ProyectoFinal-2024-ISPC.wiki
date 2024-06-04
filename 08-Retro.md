@@ -32,7 +32,7 @@ Nota: Retro no realizada por Easy1089.
 
 **Retro Sprint 2**
 
-Realizamos la siguiente dinámica en Miro, en donde cada miembro del equipo completó:
+Realizamos la siguiente dinámica en Miro por todos los integrantes del equipo en la que respondimos:
 
 ¿Qué nos ayudó a seguir adelante?
 ¿Qué nos detuvo?
