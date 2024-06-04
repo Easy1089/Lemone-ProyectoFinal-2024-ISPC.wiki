@@ -32,10 +32,10 @@ Conclusion de la Review Sprint 1: Se mejoro el frontend de la web pero se sacrif
 
 Realizamos la siguiente dinámica en Miro por todos los integrantes del equipo en la que respondimos:
 
-¿Qué nos ayudó a seguir adelante?
-¿Qué nos detuvo?
-¿Cómo podríamos hacer las cosas de manera diferente? 
-¿Qué debemos hacer a continuación? 
+* ¿Qué nos ayudó a seguir adelante?
+* ¿Qué nos detuvo?
+* ¿Cómo podríamos hacer las cosas de manera diferente? 
+* ¿Qué debemos hacer a continuación? 
 
 Compartimos link de Miro:
 
