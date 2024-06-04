@@ -26,10 +26,6 @@ Tablero Mural : https://ideaboardz.com/for/Proyecto%20Lemone%20web/5282342
 
 Conclusion de la Review Sprint 1: Se mejoro el frontend de la web pero se sacrifico funcionalidad. A tener en cuenta para el Sprint 2. 
 
-# Sprint 2
-
-Nota: Retro no realizada por Easy1089.
-
 **Retro Sprint 2**
 
 Realizamos la siguiente dinámica en Miro por todos los integrantes del equipo en la que respondimos:
