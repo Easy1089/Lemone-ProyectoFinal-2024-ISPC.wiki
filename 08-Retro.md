@@ -32,5 +32,16 @@ Nota: Retro no realizada por Easy1089.
 
 **Retro Sprint 2**
 
+Realizamos la siguiente dinámica en Miro, en donde cada miembro del equipo completó:
+
+¿Qué nos ayudó a seguir adelante?
+¿Qué nos detuvo?
+¿Cómo podríamos hacer las cosas de manera diferente? 
+¿Qué debemos hacer a continuación? 
+
+Compartimos link de Miro:
+
+https://miro.com/welcomeonboard/QmIzOXB0ellvVkFUNzc3emZTRjJUVkJ5N1N0SEcyN1RNQmZHMVREaTBOVWlnVmtTU1BXS01NS282b2RKMnNUMXwzNDU4NzY0NTkxMTM5ODk5NTg3fDI=?share_link_id=188763954339
+
 
 
