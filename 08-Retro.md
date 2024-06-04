@@ -45,4 +45,4 @@ Adjuntamos PDF también:
 
 [Retrospectives.pdf](https://github.com/user-attachments/files/15542140/Retrospectives.pdf)
 
-
+Agregamos al usuario: ispc.proyectointegradorweb@gmail.com al tablero.
