@@ -1,0 +1,1 @@
+[Video Elevator Pitch LeMone](https://drive.google.com/file/d/1FsK5x_5oz3WUAWPyFwygVID62V0qBfcT/view?usp=sharing)
