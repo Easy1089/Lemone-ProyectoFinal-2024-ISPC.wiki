@@ -1,1 +1,1 @@
-Se entrega apk de la aplicacion movil https://drive.google.com/file/d/1gMTXBJeo6cFE253AmdsFWxz_WCxkrhuB/view?usp=sharing
+Se entrega apk de la aplicacion movil: https://drive.google.com/file/d/1_BL1RBxGkpB8Xiwr2H8_ygy0K59A3puc/view?usp=drive_link
