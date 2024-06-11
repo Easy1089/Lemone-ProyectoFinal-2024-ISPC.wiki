@@ -18,4 +18,4 @@ Topic | Description
 [Proyecto](./11-Proyecto)| Proyecto Kanban
 [Video Sprint 1](./12-Video)| Video grupal
 [Testing](./13-Testing-Accesibilidad)| Documentos Evidencias
-[Video Elevator Pitch](./14-Elevator-Pitc) | Video/Presentación Elevator Pitc
+[Video Elevator Pitch](./14-Elevator-Pitch) | Video/Presentación Elevator Pitch
