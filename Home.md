@@ -18,3 +18,4 @@ Topic | Description
 [IEE830](./10-IEE830)| Documento IEE30
 [Video](./12-Video)| Video grupal
 [Testing](./13-Testing-Accesibilidad)| Documentos Evidencias
+[Video/Presentación Elevator Pitc] (./14-Elevator-Pitc) | Video/Presentación Elevator Pitc
