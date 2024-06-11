@@ -14,8 +14,8 @@ Topic | Description
 [Daily](./07-Daily)| Resumen de Daily
 [Retro](./08-Retro)| Retrospectiva de los Sprint 0,1,2
 [Releases](./09-Release)| Releases 
-[Proyecto](./10-Proyecto)| Proyecto Kanban
-[IEE830](./11-IEE830)| Documento IEE30
+[IEE830](./10-IEE830)| Documento IEE30
+[Proyecto](./11-Proyecto)| Proyecto Kanban
 [Video Sprint 1](./12-Video)| Video grupal
 [Testing](./13-Testing-Accesibilidad)| Documentos Evidencias
 [Video Elevator Pitch](./14-Elevator-Pitc) | Video/Presentación Elevator Pitc
